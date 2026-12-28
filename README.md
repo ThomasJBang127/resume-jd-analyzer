@@ -71,7 +71,7 @@ Open **`http://127.0.0.1:8000/docs`** in your browser to interact with the API:
 ### 3. Run Tests (`pytest`)
 Run the test suite offline (no API key or quota required):
 ```powershell
-pytest -v
+python -m pytest -v
 ```
 
 ## Example Output
